@@ -16,8 +16,8 @@
             <li><a href="index.html">Beranda</a></li>
             <li><a href="tentang-kami.html">Tentang Kami</a></li>
             <li class="dropdown">
-                <a href="#">Instansi <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
-                <ul class="dropdown-menu">
+                <a href="#">Lembaga <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
+                <ul class="dropdown-menu shadow-premium">
                     <li><a href="index.html#instansi">STTHBM</a></li>
                     <li><a href="index.html#instansi">SMAK Kasih Karunia</a></li>
                     <li><a href="index.html#instansi">SMPTK Kasih Karunia</a></li>
@@ -25,23 +25,25 @@
                     <li><a href="index.html#instansi">TK Kasih Karunia</a></li>
                 </ul>
             </li>
-            <li><a href="berita.html" class="active">Berita & Kegiatan</a></li>
+            <li><a href="berita.html" class="active">Berita</a></li>
             <li><a href="galeri.html">Galeri</a></li>
             <li><a href="donasi.html">Donasi</a></li>
             <li><a href="kontak.html">Kontak</a></li>
-            <li><a href="donasi.html" class="btn-donate">DONASI SEKARANG</a></li>
+            <li><a href="donasi.html" class="btn-donate shadow-premium">BERI DONASI</a></li>
         </ul>
     </nav>
 
+
     <!-- Sub Hero -->
-    <section class="sub-hero">
+    <section class="sub-hero" style="background: linear-gradient(rgba(0, 12, 26, 0.7), rgba(0, 12, 26, 0.7)), url('https://images.unsplash.com/photo-1523050853063-91589436007e?q=80&w=1200&auto=format&fit=crop') center/cover;">
         <div class="hero-content">
-            <h1>Berita & Kegiatan</h1>
-            <div class="breadcrumb">
+            <h1 class="reveal" style="font-size: 4rem; color: var(--gold-glow);">Berita & Kegiatan</h1>
+            <div class="breadcrumb reveal reveal-delay-1">
                 <a href="index.html">Beranda</a> <span>/</span> Berita
             </div>
         </div>
     </section>
+
 
     <!-- Main Content -->
     <section class="page-content" style="padding: 80px 5%;">
@@ -55,44 +57,32 @@
                     <button style="padding: 10px 25px; background: white; color: var(--navy-deep); border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">Pengumuman</button>
                 </div>
                 <div style="position: relative;">
-                    <input type="text" placeholder="Cari berita..." style="padding: 12px 20px 12px 40px; border-radius: 30px; border: 1px solid #ddd; outline: none;">
-                    <i class="fas fa-search" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #999;"></i>
-                </div>
-            </div>
-
-            <div class="news-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
-                <!-- Full News Archive (Preview + Dummy items) -->
-                <div class="news-card">
-                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1523050853063-91589436007e?q=80&w=600&auto=format&fit=crop');"></div>
-                    <div class="news-body">
+            <div class="news-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 40px;">
+                <!-- News 1 -->
+                <div class="news-card reveal reveal-delay-1">
+                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1523050853063-91589436007e?q=80&w=600&auto=format&fit=crop'); height: 250px;"></div>
+                    <div class="news-body" style="padding: 30px;">
                         <span class="news-date">25 Maret 2026</span>
-                        <h4>Wisuda Sarjana STTHBM Angkatan XX</h4>
-                        <p>Yayasan Harapan Baru dengan bangga mengumumkan keberhasilan 120 wisudawan STTHBM yang telah menyelesaikan pendidikan teologi mereka dengan prestasi yang membanggakan...</p>
-                        <a href="#" style="color: var(--gold-premium); font-weight: 700; text-decoration: none;">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                        <h4 style="font-family: 'Playfair Display'; font-size: 1.5rem; margin-top: 10px;">Wisuda Sarjana STTHBM Angkatan XX</h4>
+                        <p style="margin-top: 15px; line-height: 1.8;">Perayaan wisuda yang penuh khidmat bagi para sarjana teologi yang siap melayani bangsa dengan integritas tinggi.</p>
+                        <a href="#" style="color: var(--gold-premium); font-weight: 700; margin-top: 20px; display: inline-block;">Halaman Detail <i class="fas fa-chevron-right"></i></a>
                     </div>
                 </div>
-                <div class="news-card">
-                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=600&auto=format&fit=crop');"></div>
-                    <div class="news-body">
+                <!-- News 2 -->
+                <div class="news-card reveal reveal-delay-2">
+                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=600&auto=format&fit=crop'); height: 250px;"></div>
+                    <div class="news-body" style="padding: 30px;">
                         <span class="news-date">18 Maret 2026</span>
-                        <h4>Lomba Sains SMAK Kasih Karunia</h4>
-                        <p>Para peneliti muda dari SMAK Kasih Karunia berhasil menyabet medali emas dalam kompetisi sains tingkat provinsi yang diadakan di Jakarta Pusat kemarin...</p>
-                        <a href="#" style="color: var(--gold-premium); font-weight: 700; text-decoration: none;">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                        <h4 style="font-family: 'Playfair Display'; font-size: 1.5rem; margin-top: 10px;">Lomba Sains SMAK Kasih Karunia</h4>
+                        <p style="margin-top: 15px; line-height: 1.8;">Siswa kami menorehkan prestasi gemilang di kancah nasional dalam bidang ilmu pengetahuan alam.</p>
+                        <a href="#" style="color: var(--gold-premium); font-weight: 700; margin-top: 20px; display: inline-block;">Halaman Detail <i class="fas fa-chevron-right"></i></a>
                     </div>
                 </div>
-                <!-- Extra dummy items for archival feel -->
-                <div class="news-card">
-                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=600&auto=format&fit=crop');"></div>
-                    <div class="news-body">
+                <!-- News 3 -->
+                <div class="news-card reveal reveal-delay-3">
+                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=600&auto=format&fit=crop'); height: 250px;"></div>
+                    <div class="news-body" style="padding: 30px;">
                         <span class="news-date">10 Maret 2026</span>
-                        <h4>Program Bakti Sosial YAHARBA</h4>
-                        <p>Menanamkan rasa empati, siswa-siswi TK hingga SMA berpartisipasi dalam kunjungan kasih dan pembagian paket sembako di Panti Asuhan Harapan Kita...</p>
-                        <a href="#" style="color: var(--gold-premium); font-weight: 700; text-decoration: none;">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="news-card">
-                    <div class="news-img" style="background: url('https://images.unsplash.com/photo-1510531704581-5b2870932d60?q=80&w=600&auto=format&fit=crop');"></div>
-                    <div class="news-body">
                         <span class="news-date">05 Maret 2026</span>
                         <h4>Penerimaan Peserta Didik Baru (PPDB) 2026/2027</h4>
                         <p>Telah dibuka pendaftaran untuk seluruh jenjang pendidikan di bawah naungan Yayasan Harapan Baru. Segera bergabung bersama kami untuk masa depan yang gemilang...</p>
@@ -113,31 +103,26 @@
     </section>
 
     <!-- Footer -->
-    <footer style="background: var(--navy-deep); color: var(--white-clean); padding: 80px 8%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
-        <div style="flex: 1; min-width: 300px;">
-            <h2 style="font-family: 'Outfit'; margin-bottom: 20px;">YAHARBA</h2>
-            <p style="opacity: 0.7; font-size: 0.9rem; max-width: 400px;">Yayasan Harapan Baru berkomitmen untuk memberikan pendidikan terbaik bagi generasi penerus bangsa, mulai dari tingkat dasar hingga perguruan tinggi dengan integritas dan spiritualitas yang tinggi.</p>
+    <footer style="background: var(--navy-deep); color: var(--white-clean); padding: 100px 8%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 60px; position: relative;">
+        <div style="flex: 1.5; min-width: 300px;">
+            <h2 style="font-family: 'Playfair Display'; margin-bottom: 30px; font-size: 2.5rem; background: var(--gold-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">YAHARBA</h2>
+            <p style="opacity: 0.6; font-size: 1rem; max-width: 450px; line-height: 1.8;">Yayasan Harapan Baru berkomitmen untuk memberikan pendidikan terbaik bagi generasi penerus bangsa, mulai dari tingkat dasar hingga perguruan tinggi.</p>
         </div>
         <div style="flex: 0.5; min-width: 200px;">
-            <h4 style="margin-bottom: 20px;">Menu Cepat</h4>
-            <ul style="list-style: none; opacity: 0.8; font-size: 0.9rem;">
-                <li style="margin-bottom: 10px;"><a href="tentang-kami.html" style="color: white; text-decoration: none;">Tentang Kami</a></li>
-                <li style="margin-bottom: 10px;"><a href="index.html#instansi" style="color: white; text-decoration: none;">Instansi</a></li>
-                <li style="margin-bottom: 10px;"><a href="berita.html" style="color: white; text-decoration: none;">Berita</a></li>
-                <li style="margin-bottom: 10px;"><a href="donasi.html" style="color: white; text-decoration: none;">Donasi</a></li>
+            <h4 style="margin-bottom: 30px; font-family: 'Playfair Display'; color: var(--gold-premium); text-transform: uppercase; letter-spacing: 2px;">Navigasi</h4>
+            <ul style="list-style: none; opacity: 0.8; font-size: 0.95rem;">
+                <li style="margin-bottom: 15px;"><a href="index.html" style="color: white; text-decoration: none;">Beranda</a></li>
+                <li style="margin-bottom: 15px;"><a href="tentang-kami.html" style="color: white; text-decoration: none;">Tentang Kami</a></li>
+                <li style="margin-bottom: 15px;"><a href="galeri.html" style="color: white; text-decoration: none;">Galeri</a></li>
+                <li style="margin-bottom: 15px;"><a href="donasi.html" style="color: white; text-decoration: none;">Donasi</a></li>
             </ul>
-        </div>
-        <div style="flex: 1; min-width: 300px;">
-            <h4 style="margin-bottom: 20px;">Kontak Kami</h4>
-            <p style="opacity: 0.7; font-size: 0.9rem;"><i class="fas fa-location-dot"></i> Jl. Raya Kampus STTHBM, Jakarta, Indonesia</p>
-            <p style="opacity: 0.7; font-size: 0.9rem; margin-top: 10px;"><i class="fas fa-envelope"></i> info@yaharba.or.id</p>
-            <p style="opacity: 0.7; font-size: 0.9rem; margin-top: 10px;"><i class="fas fa-phone"></i> +62 21 1234 5678</p>
         </div>
     </footer>
 
-    <div style="background: #001226; color: rgba(255,255,255,0.4); text-align: center; padding: 20px; font-size: 0.8rem; border-top: 1px solid rgba(255,255,255,0.05);">
-        &copy; 2026 Yayasan Harapan Baru (YAHARBA). Seluruh Hak Cipta Dilindungi.
+    <div style="background: #000810; color: rgba(255,255,255,0.3); text-align: center; padding: 30px; font-size: 0.85rem;">
+        &copy; 2026 YAYASAN HARAPAN BARU (YAHARBA). SELURUH HAK CIPTA DILINDUNGI.
     </div>
+
 
     <script src="script.js"></script>
 </body>
